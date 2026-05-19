@@ -10,6 +10,7 @@ Marketing and content workspace for Knowcap. Consolidated April 2026 from notes 
 | [`campaigns/`](campaigns/) | Meta paid sprint, LinkedIn outbound, education-first landing page |
 | [`video-content/`](video-content/) | Demo videos, event/animated marketing videos |
 | [`content-ideas/`](content-ideas/) | Show concepts, content series, brand entertainment |
+| [`competitors/`](competitors/) | Per-competitor architecture + sales-angle positioning docs |
 
 ## Source notes
 
