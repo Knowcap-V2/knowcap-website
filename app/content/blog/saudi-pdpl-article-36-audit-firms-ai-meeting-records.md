@@ -7,7 +7,7 @@ description: "48 SDAIA decisions in 12 months, SAR 5M fines, no SME exemption. W
 tags: ["mena", "saudi-arabia", "pdpl", "compliance", "audit-firms", "sdaia", "ai-governance"]
 geo_audiences: ["KSA"]
 target_persona: "audit-firms"
-related_pages: ["/for/audit-and-legal", "/for/saudi-arabia"]
+related_pages: ["/for/saudi-arabia"]
 ---
 
 # Saudi PDPL Article 36: What Audit Firms Need to Know About AI Meeting Records
@@ -58,4 +58,4 @@ Before the trigger event, not after. The Knowcap MENA SME Research, June 2026, i
 
 ## Try Knowcap
 
-If your audit, accounting, or legal practice operates in Saudi Arabia and you have not yet mapped your AI meeting tool's PDPL posture, the vertical landing page [knowcap.ai/for/audit-and-legal](/for/audit-and-legal) details the compliance-first setup. Trial Knowcap free at [app.knowcap.ai/register](https://app.knowcap.ai/register) — the audit trail and bilingual export are available on day one.
+If your audit, accounting, or legal practice operates in Saudi Arabia and you have not yet mapped your AI meeting tool's PDPL posture, the Saudi Arabia page [knowcap.ai/for/saudi-arabia](/for/saudi-arabia) covers PDPL accountability. Trial Knowcap free at [app.knowcap.ai/register](https://app.knowcap.ai/register) — the audit trail and bilingual export are available on day one.
