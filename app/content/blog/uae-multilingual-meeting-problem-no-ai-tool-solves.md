@@ -7,7 +7,7 @@ description: "88% of the UAE is expat — 30% Indian, 10% Filipino, plus Arabic,
 tags: ["mena", "uae", "dubai", "multilingual", "arabic", "code-switching", "ai-meetings"]
 geo_audiences: ["UAE"]
 target_persona: "agencies"
-related_pages: ["/for/uae", "/for/agencies-and-consulting"]
+related_pages: ["/compare/knowcap-vs-otter", "/compare/knowcap-vs-fireflies"]
 ---
 
 # The UAE Multilingual Meeting Problem That No AI Tool Solves (Until Now)
@@ -50,8 +50,8 @@ Yes. The same speech models, diarization pipeline, and decision-extraction layer
 
 ### How do I trial Knowcap for a UAE agency or consulting team?
 
-Sign up at [app.knowcap.ai/register](https://app.knowcap.ai/register), invite your account director or project manager, and run your next live meeting through the platform — either by inviting the Knowcap meeting bot to a Teams or Zoom call, or by uploading a recording after the fact. The product produces the transcript, the decision log, and the action items within minutes of meeting end. Trials are free for the first 14 days with no card required. For UAE-specific positioning and pricing, the vertical landing page at [knowcap.ai/for/uae](/for/uae) details the agency and consulting team setup, and the marketing-agency segment page at [knowcap.ai/for/agencies-and-consulting](/for/agencies-and-consulting) covers the broader use case.
+Sign up at [app.knowcap.ai/register](https://app.knowcap.ai/register), invite your account director or project manager, and run your next live meeting through the platform — either by inviting the Knowcap meeting bot to a Teams or Zoom call, or by uploading a recording after the fact. The product produces the transcript, the decision log, and the action items within minutes of meeting end. Trials are free for the first 14 days with no card required. For pricing, see [knowcap.ai/pricing](/pricing).
 
 ## Try Knowcap
 
-If you run a Dubai or Abu Dhabi agency, consulting practice, or operations team and your meetings sound nothing like a US tech company's meetings, Knowcap is the only AI meeting platform built for what your room actually sounds like. Start free at [app.knowcap.ai/register](https://app.knowcap.ai/register) or read the segment-specific case at [knowcap.ai/for/uae](/for/uae).
+If you run a Dubai or Abu Dhabi agency, consulting practice, or operations team and your meetings sound nothing like a US tech company's meetings, Knowcap is the only AI meeting platform built for what your room actually sounds like. Start free at [app.knowcap.ai/register](https://app.knowcap.ai/register).

@@ -7,7 +7,7 @@ description: "MENA SMEs are reading EU AI Act analysis from US firms. The releva
 tags: ["mena", "saudi-arabia", "pdpl", "eu-ai-act", "compliance", "regulation"]
 geo_audiences: ["KSA", "UAE", "Egypt"]
 target_persona: "audit-firms"
-related_pages: ["/for/audit-and-legal", "/for/saudi-arabia"]
+related_pages: ["/for/saudi-arabia"]
 ---
 
 # Why the EU AI Act Doesn't Matter for MENA SMEs (But the KSA PDPL Absolutely Does)
@@ -58,4 +58,4 @@ For SMEs in regulated verticals (finance, healthcare, education, audit, legal) o
 
 ## Try Knowcap
 
-If your operations touch Saudi customer data or fall under the UAE AI Act Tier 3 classification, the compliance posture is the differentiator. Start a free trial at [app.knowcap.ai/register](https://app.knowcap.ai/register) or read the vertical landing page at [knowcap.ai/for/audit-and-legal](/for/audit-and-legal) for the regulated-vertical setup.
+If your operations touch Saudi customer data or fall under the UAE AI Act Tier 3 classification, the compliance posture is the differentiator. Start a free trial at [app.knowcap.ai/register](https://app.knowcap.ai/register) or read how Knowcap approaches PDPL at [knowcap.ai/for/saudi-arabia](/for/saudi-arabia).
